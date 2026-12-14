@@ -1,5 +1,7 @@
 # ROB RUN: Mute the Mini Drill
 
+Makes the Mini Drill's drilling sound in ROB RUN silent, so safes open without the noise. Only that one sound changes.
+
 ## Quick start (Windows)
 
 1. **Download** this kit: click the green **Code** button, then **Download ZIP**, and unzip it anywhere.
